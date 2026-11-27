@@ -1,0 +1,39 @@
+1
+00:00:03,209 --> 00:00:08,168
+During the holiday change freeze, exceptions get approved in chat until
+
+2
+00:00:08,168 --> 00:00:12,149
+nobody knows how much risk the team has already accepted.
+
+3
+00:00:13,186 --> 00:00:18,683
+Ice Road draws the freeze as a frozen lake. Each week’s ice thickness is the
+
+4
+00:00:18,683 --> 00:00:24,686
+remaining risk budget; every approved exception is a truck sized by its risk score.
+
+5
+00:00:25,496 --> 00:00:29,143
+Switch View As between Chair, CAB and Requester to see
+
+6
+00:00:29,143 --> 00:00:32,926
+pending requests waiting at the shore under the lantern.
+
+7
+00:00:33,729 --> 00:00:39,018
+On the Permit desk, the live risk score updates as you pick blast radius, impact and
+
+8
+00:00:39,018 --> 00:00:44,999
+rollback class, and blocks requests that overdraw the weekly budget or clash with a dependency.
+
+9
+00:00:45,817 --> 00:00:49,887
+At the Gatehouse, the owner cannot vote on their own exception;
+
+10
+00:00:49,887 --> 00:00:54,087
+two CAB approvals including the owning service team are required.
